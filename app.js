@@ -1,6 +1,6 @@
 const http = require('http');
 http.createServer((req, res) => {
-  res.end('Hello from Docker CI/CD automation!');
+  res.end('Hello from CI/CD pipeline!');
   
 })
 .listen(3000);
